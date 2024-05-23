@@ -5,3 +5,5 @@ Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em t
 
 
 [DER ‐ Diagrama entidade relacionamento](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/DER-%E2%80%90-Diagrama-entidade-relacionamento)
+
+[Event-Estorming](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Event-Estorming)
