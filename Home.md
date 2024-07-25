@@ -4,6 +4,7 @@ Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em t
 * Fase 2
   > *  [Arquitetura K8s](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-2-::-Arquitetura-K8s)
   > *  [Arquitetura limpa](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-2-::-Arquitetura-Limpa)
+  > *  [Link Vídeo Youtube](https://youtu.be/Yktn1fT3N9A)
   > * [Postman collection](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/blob/develop/Documentacao/FIAP-Pos-Tech-Challenge-grupo-71.postman_collection.zip)
   > * [Guia completo com todas as instruções para execução do projeto e a ordem de execução das APIs](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/blob/develop/Documentacao/Guia%20completo%20com%20todas%20as%20instru%C3%A7%C3%B5es%20para%20execucao%20do%20projeto%20e%20a%20ordem%20de%20execu%C3%A7%C3%A3o%20das%20APIs.pdf)
 
