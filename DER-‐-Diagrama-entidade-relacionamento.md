@@ -1,2 +1,2 @@
 
-![Diagrama entidade relacionamento](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/blob/main/Documentacao/tech-challenge-der.png)
+![Diagrama entidade relacionamento](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-Bd/blob/develop/Documentacao/tech-challenge-der.png)
