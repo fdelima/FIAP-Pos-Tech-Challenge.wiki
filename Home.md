@@ -42,9 +42,9 @@ Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em t
   > * [Guia completo com todas as instruções para execução do projeto e a ordem de execução das APIs](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/blob/fase_2/Documentacao/Guia%20completo%20com%20todas%20as%20instru%C3%A7%C3%B5es%20para%20execucao%20do%20projeto%20e%20a%20ordem%20de%20execu%C3%A7%C3%A3o%20das%20APIs.pdf)
 
 * Fase 1
-  > *  [Arquitetura hexagonal](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-1-::-Arquitetura-hexagonal)
-  > *  [DER ‐ Diagrama entidade relacionamento](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/DER-%E2%80%90-Diagrama-entidade-relacionamento)
-  > * [Event-Estorming](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-1-::-Event-Estorming)
+  > *  [Arquitetura hexagonal](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-1-%E2%80%90-Welcome-to-Software-Architecture#arquitetura-hexagonal)
+  > *  [DER ‐ Diagrama entidade relacionamento](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-1-%E2%80%90-Welcome-to-Software-Architecture#der--diagrama-entidade-relacionamento)
+  > * [Event-Estorming](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-1-%E2%80%90-Welcome-to-Software-Architecture#event-estorming)
 
 
 
