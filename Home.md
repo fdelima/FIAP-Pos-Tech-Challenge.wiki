@@ -15,7 +15,7 @@ Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em t
   >     > - Docker Image mssql-tools CI
   >     >   - [Workflow file](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-Bd/blob/main/.github/workflows/mssql-tools-docker-image.yml)
   >     >   - [Action](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-Bd/actions/runs/11096258209/job/30825884068)
-  > *  [Repositório da Function](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Function)
+  > *  [Repositório da Function [ FIAP-Pos-Tech-Challenge-Function ]](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Function)
   >    > Workflows
   >     > - Terraform In Azure with User-assigned Managed Identity
   >     >   - [Workflow file](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Function/blob/main/.github/workflows/deploy-terraform-infrastructure-in-azure.yml)
@@ -23,7 +23,7 @@ Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em t
   >     > - Build and deploy .NET Core application to Function App token-validation-function-app    
   >     >   - [Workflow file](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Function/blob/main/.github/workflows/build-deploy-token-validation-function-app.yml)
             - [Action](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Function/actions/runs/11096474790)
-  > *  [Repositório do kubernetes](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-K8s)
+  > *  [Repositório do kubernetes [ FIAP-Pos-Tech-Challenge-Infra-K8s ]](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-K8s)
   >    > Workflows
   >     > - Deploy Terraform In Azure with User-assigned Managed Identity
   >     >   - [Workflow file](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-K8s/blob/main/.github/workflows/deploy-terraform-infrastructure-in-azure.yml)
