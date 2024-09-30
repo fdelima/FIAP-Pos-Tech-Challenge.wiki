@@ -22,7 +22,7 @@ Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em t
   >     >   - [Action criando recursos no azure](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Function/actions/runs/10971260253/job/30466175006)
   >     > - Build and deploy .NET Core application to Function App token-validation-function-app    
   >     >   - [Workflow file](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Function/blob/main/.github/workflows/build-deploy-token-validation-function-app.yml)
-            - [Action](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Function/actions/runs/11096474790)
+  >     >   - [Action](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Function/actions/runs/11096474790)
   > *  [Repositório do kubernetes [ FIAP-Pos-Tech-Challenge-Infra-K8s ]](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-K8s)
   >    > Workflows
   >     > - Deploy Terraform In Azure with User-assigned Managed Identity
