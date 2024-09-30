@@ -5,7 +5,7 @@ Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em t
   > *  [Repositório da Api [ FIAP-Pos-Tech-Challenge-Api ]](https://github.com/fdelima/FIAP-Pos-Tech-Challenge)
   >    > Workflows
   >     > - Docker Image api CI
-  >     >   - [Workflow file](/.github/workflows/dotnet.yml)
+  >     >   - [Workflow file](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/blob/main/.github/workflows/dotnet.yml)
   >     >   - [Action](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/actions/runs/11095958117)
   > *  [Repositório da Banco de dados [ FIAP-Pos-Tech-Challenge-Infra-Bd ]](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-Bd)
   >    > Workflows
