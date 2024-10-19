@@ -6,4 +6,6 @@
 
 ### [Repositório do kubernetes [ FIAP-Pos-Tech-Challenge-Infra-K8s ]](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-K8s)
 
-### [Arquitetura do projeto](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Arquitetura-do-projeto)
+### Arquitetura do projeto
+
+![Arquitetura do projeto](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/blob/fase_3/Documentacao/FIAP-Pos-Tech-Challenge-Arquitetura.drawio.png)
