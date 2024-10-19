@@ -32,7 +32,7 @@ Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em t
   >     > - Deploy APP TO AKS    
   >     >   - [Workflow file](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-K8s/blob/main/.github/workflows/deploy-azure-kubernetes-service.yml)
   >     >   - [Action](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-K8s/actions/runs/11096616615/job/30826660641)
-  > *  [Arquitetura do projeto](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Arquitetura-do-projeto)
+  > *  [Arquitetura do projeto](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-3-%E2%80%90-Distribui%C3%A7%C3%A3o-da-aplica%C3%A7%C3%A3o#arquitetura-do-projeto)
 
 * Fase 2
   > *  [Arquitetura K8s](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-2-%E2%80%90-Gerenciamento-de-Kubernetes#arquitetura-k8s)
