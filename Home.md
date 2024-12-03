@@ -1,6 +1,37 @@
 # FIAP Pos Tech Challenge
 Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em todas as disciplinas da fase. Esta é uma atividade que, em princípio, deve ser desenvolvida em grupo. Importante atentar-se ao prazo de entrega, pois trata-se de uma atividade obrigatória, uma vez que vale 90% da nota de todas as disciplinas da fase. 
 
+* Fase 4
+  > *  [Link Video Youtube](https://youtu.be/?????)
+  > *  [Repositório mico serviço de pedido](https://github.com/fdelima/FIAP-Pos-Tech-Challenge) :: Microsoft SqlServer 2019 (SQL)
+  >    > Testes
+  >     > - Cobertura de testes e code coverage
+  >     >   - [Veja aqui detalhes do Xunit Code Coverage](https://html-preview.github.io/?url=https://github.com/fdelima/FIAP-Pos-Tech-Challenge/blob/develop/TestProject/CodeCoverage/Report/index.html)
+  >     > - Pipelines
+  >     >   - [Pipeline micro serviço de Pedido](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/actions/runs/12139806212/job/33848217640)
+  >     >   - [Actions micro serviço de Pedido](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/actions)
+  > *  [Repositório micro serviço de pagamento](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Pagamento) :: MongoBb (NoSql)
+  >    > Testes
+  >     > - Cobertura de testes e code coverage
+  >     >   - [Veja aqui detalhes do Xunit Code Coverage](https://html-preview.github.io/?url=https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Pagamento/blob/develop/TestProject/CodeCoverage/Report/index.html)
+  >     > - Pipelines
+  >     >   - [Pipeline micro serviço de Pagamento](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Pagamento/actions/runs/12139310147/job/33846653053)
+  >     >   - [Pipeline micro serviço de Pagamento](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Pagamento/actions)
+  > *  [Repositório micro serviço de produção](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Producao) :: Microsoft SqlServer 2019 (SQL)
+  >    > Testes
+  >     > - Cobertura de testes e code coverage
+  >     >   - [Veja aqui detalhes do Xunit Code Coverage](https://html-preview.github.io/?url=https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Producao/blob/develop/TestProject/CodeCoverage/Report/index.html)
+  >     > - Pipelines
+  >     >   - [Pipeline micro serviço de Produção](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Producao/actions/runs/12139110575/job/33845999090)
+  >     >   - [Actions micro serviço de Produção](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Producao/actions)
+  > *  [Repositório micro serviço de cadastro](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Cadastro) :: Microsoft SqlServer 2019 (SQL)
+  >    > Testes
+  >     > - Cobertura de testes e code coverage
+  >     >   - [Veja aqui detalhes do Xunit Code Coverage](https://html-preview.github.io/?url=https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Cadastro/blob/develop/TestProject/CodeCoverage/Report/index.html)
+  >     > - Pipelines
+  >     >   - [Pipeline micro serviço de Cadastro](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Cadastro/actions/runs/12139377093/job/33846868413)
+  >     >   - [Actions micro serviço de Cadastro](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Cadastro/actions)
+
 * Fase 3
   > *  [Link Video Youtube](https://youtu.be/vj1Oe8q_0IU)
   > *  [Repositório da Api [ FIAP-Pos-Tech-Challenge-Api ]](https://github.com/fdelima/FIAP-Pos-Tech-Challenge)
