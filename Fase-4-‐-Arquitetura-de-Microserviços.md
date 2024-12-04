@@ -12,4 +12,4 @@
 
 ### Arquitetura do projeto
 
-![Arquitetura do projeto](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/blob/develop/Documentacao/FIAP-Pos-Tech-Challenge-Arquitetura.drawio.png)
+![Arquitetura do projeto](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/blob/main/Documentacao/FIAP-Pos-Tech-Challenge-Arquitetura.drawio.png)
