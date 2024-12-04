@@ -3,7 +3,7 @@
 
 ### FIAP Pos Tech Challenge Grupo 71 ‐ Fase 4 - Arquitetura de Microserviços
 
-[![FIAP Pos Tech Challenge Grupo 71 ‐ Fase 4 - Arquitetura de Microserviços](https://i.ytimg.com/vi/sfkQJQAKQos/hqdefault.jpg?sqp=-oaymwFACKgBEF5IWvKriqkDMwgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAHwAQH4Af4JgALQBYoCDAgAEAEYSiBYKGUwDw==&rs=AOn4CLAzqI2OOQz5niUADRNrKMCm9r3wRQ)]()
+[![FIAP Pos Tech Challenge Grupo 71 ‐ Fase 4 - Arquitetura de Microserviços](https://i.ytimg.com/vi/sfkQJQAKQos/hqdefault.jpg?sqp=-oaymwFACKgBEF5IWvKriqkDMwgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAHwAQH4Af4JgALQBYoCDAgAEAEYSiBYKGUwDw==&rs=AOn4CLAzqI2OOQz5niUADRNrKMCm9r3wRQ)](https://youtu.be/sfkQJQAKQos)
 
 ### FIAP Pos Tech Challenge Grupo 71 ‐ Fase 3 - Distribuição da aplicação
 
