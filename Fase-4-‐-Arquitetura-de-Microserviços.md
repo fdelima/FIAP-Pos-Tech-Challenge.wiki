@@ -11,7 +11,7 @@
 :: Microsoft SqlServer 2019 
 
 
-### [Repositório do banco de dados dos micro serviços](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-Bd/tree/develop)
+### [Repositório do banco de dados dos micro serviços](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-Bd)
 
 ### Arquitetura do projeto
 
