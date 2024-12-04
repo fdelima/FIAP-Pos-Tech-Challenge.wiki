@@ -20,3 +20,5 @@
 
 [LinkedIn - Milan Jovanović](https://www.linkedin.com/feed/update/urn:li:activity:7210891959186452480/)
 
+# DER ‐ Diagrama entidade relacionamento
+![DER ‐ Diagrama entidade relacionamento](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/blob/fase_2/Documentacao/tech-challenge-der.png)
