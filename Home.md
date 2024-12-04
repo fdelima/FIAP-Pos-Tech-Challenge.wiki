@@ -31,7 +31,7 @@ Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em t
   >     > - Pipelines
   >     >   - [Pipeline micro serviço de Cadastro](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Cadastro/actions/runs/12139377093/job/33846868413)
   >     >   - [Actions micro serviço de Cadastro](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Cadastro/actions)
-
+  > *  [Arquitetura do projeto](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-4-%E2%80%90-Arquitetura-de-Microservi%C3%A7os#arquitetura-do-projeto)
 * Fase 3
   > *  [Link Video Youtube](https://youtu.be/vj1Oe8q_0IU)
   > *  [Repositório da Api [ FIAP-Pos-Tech-Challenge-Api ]](https://github.com/fdelima/FIAP-Pos-Tech-Challenge)
