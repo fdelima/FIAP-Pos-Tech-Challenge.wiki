@@ -10,6 +10,9 @@
 ### [Repositório micro serviço de cadastro](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Cadastro) 
 :: Microsoft SqlServer 2019 
 
+
+### [Repositório do banco de dados dos micro serviços](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-Bd/tree/develop)
+
 ### Arquitetura do projeto
 
 ![Arquitetura do projeto](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/blob/main/Documentacao/FIAP-Pos-Tech-Challenge-Arquitetura.drawio.png)
