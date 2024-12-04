@@ -1,7 +1,7 @@
 # FIAP Pos Tech Challenge
 Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em todas as disciplinas da fase. Esta é uma atividade que, em princípio, deve ser desenvolvida em grupo. Importante atentar-se ao prazo de entrega, pois trata-se de uma atividade obrigatória, uma vez que vale 90% da nota de todas as disciplinas da fase. 
 
-* Fase 4
+* [Fase 4 ‐ Arquitetura de Microserviços](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-4-%E2%80%90-Arquitetura-de-Microservi%C3%A7os)
   > *  [Entregáveis](https://github.com/fdelima/FIAP-Pos-Tech-Challenge?tab=readme-ov-file#entreg%C3%A1veis-fase-4-wiki)
   > *  [Link Video Youtube](https://youtu.be/sfkQJQAKQos)
   > *  [Repositório mico serviço de pedido](https://github.com/fdelima/FIAP-Pos-Tech-Challenge) :: Microsoft SqlServer 2019 (SQL)
@@ -34,7 +34,8 @@ Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em t
   >     >   - [Actions micro serviço de Cadastro](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Cadastro/actions)
   > *  [Arquitetura do projeto](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-4-%E2%80%90-Arquitetura-de-Microservi%C3%A7os#arquitetura-do-projeto)
 
-* Fase 3
+* [Fase 3 ‐ Distribuição da aplicação](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-3-%E2%80%90-Distribui%C3%A7%C3%A3o-da-aplica%C3%A7%C3%A3o)
+  > *  [Entregáveis](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/tree/fase_3?tab=readme-ov-file#entreg%C3%A1veis-fase-3-wiki)
   > *  [Link Video Youtube](https://youtu.be/vj1Oe8q_0IU)
   > *  [Repositório da Api [ FIAP-Pos-Tech-Challenge-Api ]](https://github.com/fdelima/FIAP-Pos-Tech-Challenge)
   >    > Workflows
@@ -67,14 +68,16 @@ Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em t
   >     >   - [Action](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-K8s/actions/runs/11096616615/job/30826660641)
   > *  [Arquitetura do projeto](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-3-%E2%80%90-Distribui%C3%A7%C3%A3o-da-aplica%C3%A7%C3%A3o#arquitetura-do-projeto)
 
-* Fase 2
+* [Fase 2 ‐ Gerenciamento de Kubernetes](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-2-%E2%80%90-Gerenciamento-de-Kubernetes)
+  > *  [Entregáveis](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/tree/fase_2?tab=readme-ov-file#entrega-fase-2-wiki)
   > *  [Arquitetura K8s](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-2-%E2%80%90-Gerenciamento-de-Kubernetes#arquitetura-k8s)
   > *  [Arquitetura limpa](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-2-%E2%80%90-Gerenciamento-de-Kubernetes#arquitetura-limpa)
   > *  [Link Vídeo Youtube](https://youtu.be/Yktn1fT3N9A)
   > * [Postman collection](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/blob/fase_2/Documentacao/FIAP-Pos-Tech-Challenge-grupo-71.postman_collection.zip)
   > * [Guia completo com todas as instruções para execução do projeto e a ordem de execução das APIs](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/blob/fase_2/Documentacao/Guia%20completo%20com%20todas%20as%20instru%C3%A7%C3%B5es%20para%20execucao%20do%20projeto%20e%20a%20ordem%20de%20execu%C3%A7%C3%A3o%20das%20APIs.pdf)
 
-* Fase 1
+* [Fase 1 ‐ Welcome to Software Architecture](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-1-%E2%80%90-Welcome-to-Software-Architecture)
+  > *  [Entregáveis](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-1-%E2%80%90-Welcome-to-Software-Architecture)
   > *  [Arquitetura hexagonal](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-1-%E2%80%90-Welcome-to-Software-Architecture#arquitetura-hexagonal)
   > *  [DER ‐ Diagrama entidade relacionamento](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-1-%E2%80%90-Welcome-to-Software-Architecture#der--diagrama-entidade-relacionamento)
   > * [Event-Estorming](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-1-%E2%80%90-Welcome-to-Software-Architecture#event-estorming)
