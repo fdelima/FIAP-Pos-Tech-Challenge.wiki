@@ -2,7 +2,7 @@
 Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em todas as disciplinas da fase. Esta é uma atividade que, em princípio, deve ser desenvolvida em grupo. Importante atentar-se ao prazo de entrega, pois trata-se de uma atividade obrigatória, uma vez que vale 90% da nota de todas as disciplinas da fase. 
 
 * Fase 4
-  > *  [Link Video Youtube](https://youtu.be/?????)
+  > *  [Link Video Youtube](https://youtu.be/sfkQJQAKQos)
   > *  [Repositório mico serviço de pedido](https://github.com/fdelima/FIAP-Pos-Tech-Challenge) :: Microsoft SqlServer 2019 (SQL)
   >    > Testes
   >     > - Cobertura de testes e code coverage
