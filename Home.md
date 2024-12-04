@@ -2,6 +2,7 @@
 Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em todas as disciplinas da fase. Esta é uma atividade que, em princípio, deve ser desenvolvida em grupo. Importante atentar-se ao prazo de entrega, pois trata-se de uma atividade obrigatória, uma vez que vale 90% da nota de todas as disciplinas da fase. 
 
 * Fase 4
+  > *  [Entregáveis](https://github.com/fdelima/FIAP-Pos-Tech-Challenge?tab=readme-ov-file#entreg%C3%A1veis-fase-4-wiki)
   > *  [Link Video Youtube](https://youtu.be/sfkQJQAKQos)
   > *  [Repositório mico serviço de pedido](https://github.com/fdelima/FIAP-Pos-Tech-Challenge) :: Microsoft SqlServer 2019 (SQL)
   >    > Testes
@@ -32,6 +33,7 @@ Tech Challenge é o projeto da fase que englobará os conhecimentos obtidos em t
   >     >   - [Pipeline micro serviço de Cadastro](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Cadastro/actions/runs/12139377093/job/33846868413)
   >     >   - [Actions micro serviço de Cadastro](https://github.com/fdelima/FIAP-Pos-Tech-Challenge-Micro-Servico-Cadastro/actions)
   > *  [Arquitetura do projeto](https://github.com/fdelima/FIAP-Pos-Tech-Challenge/wiki/Fase-4-%E2%80%90-Arquitetura-de-Microservi%C3%A7os#arquitetura-do-projeto)
+
 * Fase 3
   > *  [Link Video Youtube](https://youtu.be/vj1Oe8q_0IU)
   > *  [Repositório da Api [ FIAP-Pos-Tech-Challenge-Api ]](https://github.com/fdelima/FIAP-Pos-Tech-Challenge)
