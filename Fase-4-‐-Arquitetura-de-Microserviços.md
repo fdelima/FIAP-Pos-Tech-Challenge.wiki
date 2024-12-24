@@ -30,3 +30,12 @@
 
 ### Micro serviço de pagamento :: MongoDb (NoSql)
 ![image](https://raw.githubusercontent.com/fdelima/FIAP-Pos-Tech-Challenge-Infra-Bd/develop/Documentacao/tech-challenge-micro-servico-pagamento-der.png)
+
+
+
+
+feedback do professor
+
+A entrega está excelente, parabéns! A documentação ficou muito bem feita, os pipelines estão impecáveis, a cobertura de testes está ótima e os testes em si ficaram muito bem elaborados. A arquitetura dos microserviços foi desenhada de forma exemplar, com cada aplicação conectada à sua própria base de dados, como é recomendado. O desenho da arquitetura está muito claro, e as ideias foram explicadas de maneira objetiva e precisa. Ótimo trabalho ficou realmente muito bom!
+
+Quinta-feira, 19 de Dezembro de 2024, às 19h58
